@@ -1,0 +1,6 @@
+{
+  "name": "Digital Tasbeeh",
+  "description": "A beautiful, modern, and interactive digital tasbeeh and dhikr counter with customizable targets, streaks, and session history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
