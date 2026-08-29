@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Settings, Volume2, Vibrate, Moon, Sun, Keyboard, X, Play, Sparkles } from 'lucide-react';
+import { Settings, Volume2, Vibrate, Moon, Sun, Keyboard, X, Play, Sparkles, Link, CreativeCommons } from 'lucide-react';
 import { AppSettings } from '../types';
 import { playTasbeehClick } from '../utils/audio';
 import { triggerHaptic } from '../utils/haptics';
@@ -274,6 +274,15 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
               <div className="text-center text-[11px] text-slate-500 flex items-center justify-center gap-1.5">
                 <Sparkles size={13} className="text-amber-500/80" />
                 <span>100% Offline &amp; Private — Stored securely in your browser.</span>
+              </div>
+              <div className="text-center text-[11px] text-slate-500 flex items-center justify-center gap-1.5">
+                
+                <CreativeCommons size={13} className="text-amber-500/80" />
+                <span> Created by ' Mohammad Faizan '    : </span>
+                <a className="text-sky-700 font-bold underline" href="https://m-faizan-portfolio.vercel.app" target="_blank" rel="noopener noreferrer">
+                <Link size={13} className="text-amber-500/80 inline  " />
+                 <span className="text-sky-700 font-bold underline px-1"> Visit Faizan </span>
+                </a>
               </div>
             </div>
           </motion.div>
