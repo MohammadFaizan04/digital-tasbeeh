@@ -62,6 +62,9 @@ export const metadata: Metadata = {
   icons: {
     icon: "/favicon.ico",
   },
+  verification: {
+    google: "google698606b931397f10.html",
+  },
 };
 
 
